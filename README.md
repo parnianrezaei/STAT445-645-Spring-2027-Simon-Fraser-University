@@ -1,4 +1,4 @@
-# STAT 445/645, Spring 2027
+# SFU STAT 445/645, Spring 2027
 Simon Fraser University
 
 This repository contains tutorial materials for STAT 445/645.
